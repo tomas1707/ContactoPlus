@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cscto\\OneDrive\\Documentos\\Componentes Net Core\\ContactosPlus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|c:\\users\\cscto\\onedrive\\documentos\\componentes net core\\contactosplus\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{16FAB72D-FBD5-42DC-B725-8112A14175C3}|ContactosPlus.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\cscto\\OneDrive\\Documentos\\Componentes Net Core\\ContactosPlus\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\cscto\\OneDrive\\Documentos\\Componentes Net Core\\ContactosPlus\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-30T20:45:06.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
